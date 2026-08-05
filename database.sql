@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS sistema_login;
+USE sistema_login;
+
+CREATE TABLE tb_usuario (
+    id INT PRIMARY KEY AUTO_INCREMENT,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(150) NOT NULL UNIQUE,
+    senha VARCHAR(60) NOT NULL,
+    foto VARCHAR(255) NULL,
+    data_cadastro DATETIME DEFAULT CURRENT_TIMESTAMP
+);

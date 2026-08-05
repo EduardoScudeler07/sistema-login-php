@@ -1,0 +1,317 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+/* ===================================================
+   CONFIGURAÇÕES GERAIS E CARD (Comum a todas as telas)
+   =================================================== */
+body {
+    background: linear-gradient(135deg, #070e2b 0%, #0d1a44 50%, #060b24 100%);
+    background-attachment: fixed;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    color: #ffffff;
+}
+
+.inicio {
+    background-color: #080d2b;
+    border: 1px solid #151d45;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    text-align: center;
+}
+
+.inicio h3 {
+    font-weight: 700;
+    font-size: 1.75rem;
+    margin-bottom: 0.5rem;
+}
+
+.inicio .text-secondary {
+    color: #5c6b8e ;
+    font-size: 0.9rem;
+    margin-bottom: 1.5rem;
+}
+
+.inicio form .form-label {
+    display: block;
+    text-align: left;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin-bottom: 0.4rem;
+}
+
+/* Campos de entrada (Inputs escuros) */
+.inicio form .form-control {
+    background-color: #05091e ;
+    border: 1px solid #151f42 ;
+    color: #ffffff ;
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    height: auto;
+}
+
+.inicio form .form-control::placeholder {
+    color: #3b486b ;
+}
+
+.btn-inicio1 {
+    display: block;
+    width: 100%;
+    background-color: #f1bf42 ;
+    border-color: #f1bf42 ;
+    color: #1a1a1a ;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-bottom: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+
+
+.btn-inicio2 {
+    display: block;
+    width: 100%;
+    background-color: #1d5cb0 ;
+    border-color: #1d5cb0 ;
+    color: #ffffff ;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    transition: all 0.2s ease-in-out;
+}
+
+.btn-inicio2:hover {
+    background-color: #164a91 ;
+    border-color: #164a91 ;
+}
+
+
+
+
+
+.btn-login1 {
+    display: block;
+    width: 100%;
+    background-color: #f1bf42 ;
+    border-color: #f1bf42 ;
+    color: #1a1a1a ;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+
+.btn-login2 {
+    display: block;
+    width: 100%;
+    background: transparent ;
+    border: none ;
+    color: #ffffff ;
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    box-shadow: none ;
+}
+
+.btn-login2:hover {
+    opacity: 0.8;
+    text-decoration: none;
+}
+/* ===================================================
+   BOTÕES DA TELA DE CADASTRO
+   =================================================== */
+
+/* Botão Amarelo - Criar Conta */
+.btn-cadastro1 {
+    display: block;
+    width: 100%;
+    background-color: #f1bf42 ;
+    border-color: #f1bf42 ;
+    color: #1a1a1a ;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+    transition: all 0.2s ease-in-out;
+}
+
+
+
+/* Link/Botão - Voltar */
+.btn-cadastro2 {
+    display: block;
+    width: 100%;
+    background: transparent ;
+    border: none ;
+    color: #ffffff ;
+    font-weight: 500;
+    font-size: 0.95rem;
+    margin-bottom: 1rem;
+    text-decoration: none;
+    box-shadow: none ;
+}
+
+.btn-cadastro2:hover {
+    opacity: 0.8;
+    text-decoration: none;
+}
+
+
+.link_login {
+    color: #f1bf42 ;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.link_login:hover {
+     color: #f1bf42 ;
+}
+
+/* ===================================================
+   ESTILOS ESPECÍFICOS DA TELA DE PERFIL
+   =================================================== */
+
+.perfil-card h3 {
+    text-align: center;
+}
+
+.perfil-card p.text-secondary {
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+
+
+
+/* Caixa com as Informações do Usuário */
+.info-box {
+    background-color: #051321;
+    border: 1px solid #132a42;
+    border-radius: 10px;
+    padding: 1rem 1.25rem;
+    text-align: left;
+}
+
+.info-row {
+    
+    padding: 0.4rem 0;
+    font-size: 0.85rem;
+}
+
+.info-label {
+    color: #7b88a8;
+}
+
+.info-value {
+    color: #7b88a8;
+}
+
+.info-value.highlight {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+/* Botão Sair da Conta (Borda sutil e fundo escuro) */
+.btn-outline-perfil {
+    display: block;
+    width: 100%;
+    background-color: #051321;
+    border: 1px solid #132a42;
+    color: #ffffff ;
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 0.65rem 1rem;
+    border-radius: 8px;
+    text-decoration: none;
+
+}
+
+.btn-outline-perfil:hover {
+    background-color: #0b2035;
+    border-color: #1e3f61;
+    color: white;
+    text-decoration: none;
+}
+
+/* Link Voltar ao início */
+.link-voltar {
+    display: block;
+    color: #7b88a8;
+    font-size: 0.85rem;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.link-voltar:hover {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.btn-perfil {
+    display: block;
+    width: 100%;
+    background-color: #f1bf42 ;
+    border-color: #f1bf42 ;
+    color: #1a1a1a ;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.btn-edicao {
+    display: block;
+    width: 100%;
+    background-color: #f1bf42 ;
+    border-color: #f1bf42 ;
+    color: #1a1a1a ;
+    font-weight: 600;
+    padding: 0.75rem 1rem;
+    border-radius: 8px;
+    margin-top: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+
+
+.avatar-circle {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    background-color: #0b253a;
+    border: 1px solid #1c3c5a;
+   
+    font-size: 1.8rem;
+    font-weight: 500;
+    color: #ffffff;
+}
+
+.avatar-img {
+    width: 100%;
+    height: 100%;
+    max-width: 100%;
+    max-height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    display: block;
+}
+
+.alert-custom {
+    background-color: #3a0d14;
+    border: 1px solid rgba(255, 90, 90, 0.35);
+    color: #ff8080;
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 0.9rem;
+    margin-bottom: 1rem;
+}

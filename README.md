@@ -31,7 +31,7 @@ Sistema de autenticação completo, desenvolvido do zero como projeto de estudo,
 
 ##  Estrutura do projeto
 
-\`\`\`
+
 sistema_login/
 ├── assets/
 │   ├── css/
@@ -51,7 +51,6 @@ sistema_login/
 ├── cadastro.php
 ├── perfil.php
 └── logout.php
-\`\`\`
 
 ## Como rodar localmente
 
@@ -61,9 +60,7 @@ sistema_login/
 4. Ajuste as credenciais em `config/conexao.php`, se necessário
 5. Acesse `http://localhost/sistema_login/`
 
-## Screenshots
 
-*(adicionar prints das telas de login, cadastro e perfil aqui)*
 
 ## Aprendizados
 
